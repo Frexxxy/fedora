@@ -12,7 +12,7 @@
   - Search for the "Konsole"
   - Change the "Start" shortcut to "Meta + T"
 
-# Install software
+# Install
 ## Prereqs
 ``` console
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
@@ -38,6 +38,11 @@ sudo dnf install gnome-tweaks
 sudo dnf install timeshift
 sudo dnf install vorta
 ```
+
+## Font
+### Lato
+1. Download Font from https://fonts.google.com/selection?preview.script=Latn
+2. Install on system
 
 ### Configuration Evolution
 1. Add Mail account
